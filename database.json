@@ -1,0 +1,6 @@
+{
+    "database": "test_db",
+    "username": "test_user",
+    "password": "FAKE_DATABASE_PASSWORD_123",
+    "api_key": "FAKE_API_KEY_FOR_VAULTSCAN"
+}
